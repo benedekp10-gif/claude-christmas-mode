@@ -1,0 +1,13 @@
+{
+  "name": "claude-christmas-mode",
+  "description": "A Christmas look for Claude Code: a string of lights, snowfall and a small Claude in a Santa hat.",
+  "owner": {
+    "name": "benedekp10-gif"
+  },
+  "plugins": [
+    {
+      "name": "karacsony",
+      "source": "./"
+    }
+  ]
+}

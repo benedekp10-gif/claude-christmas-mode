@@ -1,0 +1,6 @@
+{
+  "name": "karacsony",
+  "version": "0.1.0",
+  "description": "Karácsonyi mód: égősorok, hóesés, havas fenyők, kandallóhang és mikulássapkás Claude figura. /karacsony be vagy ki.",
+  "types": "./types/index.d.ts"
+}
